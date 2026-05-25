@@ -1,0 +1,15 @@
+/Users/shivang/Desktop/Simform/Practical-24/Employee.DAL/bin/Debug/net8.0/Employee.DAL.deps.json
+/Users/shivang/Desktop/Simform/Practical-24/Employee.DAL/bin/Debug/net8.0/Employee.DAL.runtimeconfig.json
+/Users/shivang/Desktop/Simform/Practical-24/Employee.DAL/bin/Debug/net8.0/Employee.DAL.dll
+/Users/shivang/Desktop/Simform/Practical-24/Employee.DAL/bin/Debug/net8.0/Employee.DAL.pdb
+/Users/shivang/Desktop/Simform/Practical-24/Employee.DAL/obj/Debug/net8.0/Employee.DAL.csproj.AssemblyReference.cache
+/Users/shivang/Desktop/Simform/Practical-24/Employee.DAL/obj/Debug/net8.0/Employee.DAL.GeneratedMSBuildEditorConfig.editorconfig
+/Users/shivang/Desktop/Simform/Practical-24/Employee.DAL/obj/Debug/net8.0/Employee.DAL.AssemblyInfoInputs.cache
+/Users/shivang/Desktop/Simform/Practical-24/Employee.DAL/obj/Debug/net8.0/Employee.DAL.AssemblyInfo.cs
+/Users/shivang/Desktop/Simform/Practical-24/Employee.DAL/obj/Debug/net8.0/Employee.DAL.csproj.CoreCompileInputs.cache
+/Users/shivang/Desktop/Simform/Practical-24/Employee.DAL/obj/Debug/net8.0/Employee.DAL.sourcelink.json
+/Users/shivang/Desktop/Simform/Practical-24/Employee.DAL/obj/Debug/net8.0/Employee.DAL.dll
+/Users/shivang/Desktop/Simform/Practical-24/Employee.DAL/obj/Debug/net8.0/refint/Employee.DAL.dll
+/Users/shivang/Desktop/Simform/Practical-24/Employee.DAL/obj/Debug/net8.0/Employee.DAL.pdb
+/Users/shivang/Desktop/Simform/Practical-24/Employee.DAL/obj/Debug/net8.0/Employee.DAL.genruntimeconfig.cache
+/Users/shivang/Desktop/Simform/Practical-24/Employee.DAL/obj/Debug/net8.0/ref/Employee.DAL.dll
