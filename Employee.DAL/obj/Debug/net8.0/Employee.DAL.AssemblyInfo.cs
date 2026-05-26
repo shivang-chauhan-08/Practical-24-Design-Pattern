@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Employee.DAL")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c69575cfce9f2bccfe1f88004fdf536437c7c12c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+772ffdf28f21aeeea778f00e4afe25a2c9ff5f11")]
 [assembly: System.Reflection.AssemblyProductAttribute("Employee.DAL")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Employee.DAL")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
